@@ -10,7 +10,7 @@ namespace StudentManagementFileMode
             InitializeComponent();
         }
         //raouf on est la
-
+        // merouane on est la
         // Validate the form and save the student when all values are correct.
         private void SaveStudentButton_Click(object sender, EventArgs e)
         {
